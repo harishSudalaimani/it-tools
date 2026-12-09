@@ -5,7 +5,7 @@
   "version": "2024.10.22-7ca5933",
   "packageManager": "pnpm@9.11.0",
   "overrides": {
-    "date-fns": "2.30.0",
+    "date-fns": "$date-fns",
     "date-fns-tz": "2.0.1"
   },
   "description": "Collection of handy online tools for developers, with great UX. ",
