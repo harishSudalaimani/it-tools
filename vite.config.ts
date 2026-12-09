@@ -1,3 +1,4 @@
+
 import { resolve } from 'node:path';
 import { URL, fileURLToPath } from 'node:url';
 
@@ -98,18 +99,27 @@ export default defineConfig({
     }),
     Unocss(),
   ],
+
   base: baseUrl,
+
+  preview: {
+    allowedHosts: ['tool.kiroku.life'],
+  },
+
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
     },
   },
+
   define: {
     'import.meta.env.PACKAGE_VERSION': JSON.stringify(process.env.npm_package_version),
   },
+
   test: {
     exclude: [...configDefaults.exclude, '**/*.e2e.spec.ts'],
   },
+
   build: {
     target: 'esnext',
   },
